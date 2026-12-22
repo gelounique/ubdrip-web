@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><script>(function(){try{var d=document.documentElement,m=document.cookie.match(/(?:^|; )ub_lang=(en|de)/),q=/[?&]lang=(en|de)/.exec(location.search),l=q?q[1]:(m?m[1]:localStorage.getItem('ub_lang'));if(l==='en'){d.style.visibility='hidden';setTimeout(function(){d.style.visibility=''},2500)}}catch(e){}})()</script>
+<meta charset="utf-8">
+<script>if(location.protocol==="http:"&&location.hostname!=="localhost"&&location.hostname!=="127.0.0.1")location.replace("https://"+location.host+location.pathname+location.search+location.hash);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UBDrip by gelounique – Vocal-Effekte aufs Wort malen (VST3 für jede DAW)</title>
+<meta name="description" content="UBDrip: Vocal-Effekte direkt aufs Wort malen. Throw, Reverse, Riser, Stutter, Tape, Demon, Doubler und Phone – Wort anklicken, hören, als WAV in die DAW ziehen. VST3 &amp; Standalone für Windows, live im Browser testen.">
+<meta name="theme-color" content="#050506">
+<link rel="canonical" href="https://ubdrip.uniquebaby.de/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UNIQUEBABY">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="UBDrip – Mal den Effekt direkt aufs Wort">
+<meta property="og:description" content="Wort anklicken, Effekt draufmalen, in die DAW ziehen. Acht Vocal-Effekte in einem Plugin – jetzt live im Browser testen.">
+<meta property="og:url" content="https://ubdrip.uniquebaby.de/">
+<meta property="og:image" content="https://ubdrip.uniquebaby.de/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UBDrip – Vocal-Effekte aufs Wort malen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UBDrip – Mal den Effekt direkt aufs Wort">
+<meta name="twitter:description" content="Wort anklicken, Effekt draufmalen, in die DAW ziehen. Acht Vocal-Effekte in einem Plugin – jetzt live im Browser testen.">
+<meta name="twitter:image" content="https://ubdrip.uniquebaby.de/assets/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "UBDrip by gelounique", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.3.2", "url": "https://ubdrip.uniquebaby.de/", "image": "https://ubdrip.uniquebaby.de/assets/og.jpg", "description": "UBDrip: Vocal-Effekte direkt aufs Wort malen. Throw, Reverse, Riser, Stutter, Tape, Demon, Doubler und Phone – Wort anklicken, hören, als WAV in die DAW ziehen. VST3 & Standalone für Windows, live im Browser testen.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "Gelo Santino Mares"}, "publisher": {"@type": "Organization", "name": "MARES Projects GmbH", "url": "https://uniquebaby.de/"}}</script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css?v=1">
+<link rel="stylesheet" href="css/drip.css?v=1">
+<link rel="stylesheet" href="ubx/ubx.css?v=202612221">
+</head>
+<body>
+
+<div id="ld" aria-hidden="true"><div class="ld-ico"><canvas id="ldRing" width="264" height="264"></canvas><img src="assets/ub-white.png" alt=""></div><span class="ld-pc" id="ldPc">0</span></div>
+
+<div class="ubx-ring ubx-ring--drip" aria-hidden="true"><div class="bgr-f"><canvas data-drip-ring></canvas></div></div>
+<header class="gh" id="nav"><div class="gh-in"><div class="gh-l"><a class="gh-logo" href="https://uniquebaby.de/" aria-label="Zurück zu UNIQUEBABY"><img class="w" src="ubx/uniquebaby.png" alt="UNIQUEBABY" height="17"><img class="m" src="ubx/ub-small.png" alt="UNIQUEBABY" height="24"></a><a class="gh-prod" href="#top">UBDrip<span class="t">Beta</span></a></div><div class="gh-r"><button class="gh-menu" type="button" aria-expanded="false" aria-controls="gh-nav" onclick="var o=this.closest('.gh').classList.toggle('open');this.setAttribute('aria-expanded',o)"><i aria-hidden="true"></i>Menü</button><nav aria-label="Navigation"><ul class="gh-nav" id="gh-nav"><li><a href="https://ubgrade.uniquebaby.de/">UBGrade</a></li><li><a href="https://flow.uniquebaby.de/">flow</a></li><li><a href="#top" aria-current="page">UBDrip</a></li><li><a href="https://ubtune.uniquebaby.de/">UBTune</a></li><li><a href="https://ubmaster.uniquebaby.de/">UBMaster</a></li><li><a href="https://ubopen.uniquebaby.de/">UBOpen</a></li><li><a href="https://uniquebaby.de/lab">UB Lab</a></li></ul></nav><a class="btn sm ubx-beta" href="#beta-anfragen" data-app="UBDrip">Beta anfragen</a></div></div></header>
+
+<main id="top">
+
+<section class="hero" id="hero">
+  <div class="hero-txt">
+    <div class="eyebrow reveal">UBDrip 1.3.2 · by gelounique</div>
+    <h1 class="reveal">Mal den Effekt.<br><span class="silver">Direkt aufs Wort.</span></h1>
+    <p class="lead reveal">Wort anklicken, Effekt drauf, fertig. Acht Vocal-Effekte in einem Plugin, die genau da sitzen, wo du sie hinmalst. Danach ziehst du sie als WAV in deine DAW.</p>
+    <div class="cta reveal">
+      <a class="btn primary" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>Live ausprobieren</a>
+      <a class="btn ghost ubx-beta" href="#beta-anfragen" data-app="UBDrip">Beta anfragen</a>
+    </div>
+    <div class="stats reveal">
+      <div><b>8</b><span>Effekte</span></div>
+      <div><b>6</b><span>FX-Module pro Effekt</span></div>
+      <div><b>1</b><span>Klick pro Wort</span></div>
+    </div>
+  </div>
+  <div class="hero-vis"><canvas class="hero-ring" data-drip-ring="word" aria-hidden="true"></canvas></div>
+</section>
+
+<!-- DEMO -->
+<section class="sec" id="demo">
+  <div class="wrap wide">
+    <div class="head reveal">
+      <div class="eyebrow">Live-Demo</div>
+      <h2>Klick aufs Wort. Zack, Drip.</h2>
+      <p>Das ist die echte UBDrip-Engine, direkt im Browser. Vocal und Beat sind von unique. <b>Ton an</b>, Effekt wählen, Wort anklicken.</p>
+    </div>
+    <div class="dd panel reveal">
+      <div class="dd-top">
+        <div class="dd-scr"><canvas id="dScope" aria-hidden="true"></canvas><b id="dNow" class="notranslate">DRY</b></div>
+        <div class="ab" id="dAB" role="group" aria-label="Vergleich"><button type="button" data-ab="0" aria-pressed="false">Trocken</button><button type="button" data-ab="1" class="on" aria-pressed="true">Mit Drip</button></div>
+        <button type="button" class="tg" id="dBeat" aria-pressed="true"><i></i>Beat</button>
+        <label class="bpm"><span class="notranslate">BPM</span><input id="dBpm" type="number" inputmode="numeric" min="50" max="240" value="174" readonly aria-label="BPM"></label>
+      </div>
+      <div class="dd-tl" id="dScroll"><canvas id="dTl" tabindex="0" role="application" aria-label="Wellenform der Vocal. Wort anklicken, um den gewählten Effekt draufzumalen."></canvas></div>
+      <div class="dd-hint"><span class="mo">Klick = Effekt drauf · nochmal = weg · ziehen = Bereich · Reiter ziehen = verschieben · Rechtsklick = löschen</span><span class="to">Tippen = Effekt drauf · nochmal = weg · wischen = scrollen</span></div>
+      <div class="dd-bar">
+        <button type="button" class="btn primary" id="dPlay" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ip" d="M8 5.5v13l10.5-6.5z" fill="currentColor"/><path class="is" d="M7 7h10v10H7z" fill="currentColor"/></svg><span id="dPlayT">Abspielen</span></button>
+        <button type="button" class="btn ghost" id="dDice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c3.6 4.7 6.5 8 6.5 11.6a6.5 6.5 0 0 1-13 0C5.5 10.5 8.4 7.2 12 2.5Z" fill="currentColor"/></svg>Zufalls-Drip</button>
+        <div class="dd-sm"><button type="button" id="dUndo">Rückgängig</button><button type="button" id="dClear">Leeren</button><button type="button" id="dReset">Beispiel</button></div>
+        <button type="button" class="own" id="dOwn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 15v4h14v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="dOwnT">Eigene Vocal laden</span></button>
+        <input type="file" id="dFile" accept="audio/*" hidden>
+      </div>
+      <div class="dd-low">
+        <div><div class="dd-l"><span>Dein Pinsel</span><b id="dBrush" class="notranslate">STUTTER</b></div><div class="fxg" id="dFx"></div><p class="fine" id="dStat" role="status" aria-live="polite">Lädt …</p></div>
+        <div class="ed" id="dEd"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EFFEKTE -->
+<section class="sec" id="effekte">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Acht Effekte</div>
+      <h2>Vom kleinen Move zum Dämon.</h2>
+      <p>Jeder Effekt hat seine eigene Farbe. Du siehst im Song sofort, was wo passiert.</p>
+    </div>
+    <div class="fxks">
+      <article class="fxk panel reveal" style="--c:#ff4b4b"><div class="fxk-t"><h3 class="notranslate">Throw</h3><button type="button" class="hear" data-hear="0" aria-label="Throw anhören"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Anhören</span></button></div><p>Wirft das letzte Wort als Echo hinterher. Im Takt, Ping-Pong, mit Feedback bis zum Anschlag.</p></article>
+      <article class="fxk panel reveal" style="--c:#ff6fb0"><div class="fxk-t"><h3 class="notranslate">Reverse</h3><button type="button" class="hear" data-hear="1" aria-label="Reverse anhören"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Anhören</span></button></div><p>Rückwärts-Hall, der von hinten ins Wort zieht und exakt auf dem Einsatz landet.</p></article>
+      <article class="fxk panel reveal" style="--c:#e255ff"><div class="fxk-t"><h3 class="notranslate">Riser</h3><button type="button" class="hear" data-hear="2" aria-label="Riser anhören"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Anhören</span></button></div><p>Baut Spannung aus deiner eigenen Stimme. Ein halber bis vier Takte, ohne den Pitch anzufassen.</p></article>
+      <article class="fxk panel reveal" style="--c:#ffd23f"><div class="fxk-t"><h3 class="notranslate">Stutter</h3><button type="button" class="hear" data-hear="3" aria-label="Stutter anhören"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Anhören</span></button></div><p>w-w-w-Wort. Stottert vor dem Wort und läuft rein, das Wort selbst bleibt heil.</p></article>
+      <article class="fxk panel reveal" style="--c:#ff8a3d"><div class="fxk-t"><h3 class="notranslate">Tape</h3><button type="button" class="hear" data-hear="4" aria-label="Tape anhören"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Anhören</span></button></div><p>Tape-Stop, Tape-Start oder Halftime. Mit Wobble und Lofi, wenn’s dreckig sein soll.</p></article>
+      <article class="fxk panel reveal" style="--c:#a04bff"><div class="fxk-t"><h3 class="notranslate">Demon</h3><button type="button" class="hear" data-hear="5" aria-label="Demon anhören"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Anhören</span></button></div><p>Bis zu 19 Halbtöne tiefer plus Grit. Klingt, als hätte jemand den Falschen angerufen.</p></article>
+      <article class="fxk panel reveal" style="--c:#2ee6c5"><div class="fxk-t"><h3 class="notranslate">Doubler</h3><button type="button" class="hear" data-hear="6" aria-label="Doubler anhören"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Anhören</span></button></div><p>Macht aus einer Stimme zwei, vier oder einen ganzen Chor. Dein Original bleibt in der Mitte.</p></article>
+      <article class="fxk panel reveal" style="--c:#b6ff3b"><div class="fxk-t"><h3 class="notranslate">Phone</h3><button type="button" class="hear" data-hear="7" aria-label="Phone anhören"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Anhören</span></button></div><p>Telefon, Radio oder Megafon. Mit Drive, Rauschen und Crush.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PLUGIN -->
+<section class="sec" id="plugin">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Das Plugin</div>
+      <h2>Sieht aus wie Neon. Arbeitet wie ein Skalpell.</h2>
+      <p>Oben die Vocal, unten die Effekte, rechts die Regler. Alles auf einer Seite, nichts versteckt.</p>
+    </div>
+    <div class="shot-tabs reveal notranslate" role="tablist">
+      <button type="button" class="on" data-shot="riser">RISER</button><button type="button" data-shot="stutter">STUTTER</button><button type="button" data-shot="stutter-curve">CURVE</button><button type="button" data-shot="throw-fx">FX</button><button type="button" data-shot="demon">DEMON</button>
+    </div>
+    <figure class="shot reveal"><img id="shotImg" src="assets/shot-riser.webp" srcset="assets/shot-riser-1x.webp 1180w, assets/shot-riser.webp 2360w" sizes="(max-width:1236px) 94vw, 1124px" alt="UBDrip Plugin-Oberfläche: Vocal-Wellenform mit aufgemalten Effekten, acht Effekt-Karten und Reglern" width="2360" height="1600" loading="lazy" decoding="async"></figure>
+    <div class="anno reveal">
+      <div><b>01 · Wellenform</b><span>UBDrip erkennt jedes Wort und trifft den Einsatz auf den Sample genau. Oder du ziehst dir den Bereich selbst.</span></div>
+      <div><b>02 · Effekt-Karten</b><span>Eine Karte anklicken, schon ist sie dein Pinsel. Jede mit eigenem Mix und An/Aus.</span></div>
+      <div><b>03 · Regler</b><span>Sound, Lautstärke-Kurve und eine kleine FX-Kette. Doppelklick setzt zurück.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABLAUF -->
+<section class="sec" id="ablauf">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">So läuft’s</div>
+      <h2>Abspielen. Malen. Rüberziehen.</h2>
+    </div>
+    <div class="modes">
+      <article class="mode panel reveal"><div class="mode-top"><span class="tag">01</span><h3>Abspielen</h3></div><p>UBDrip auf die Vocal-Spur legen und den Song starten. Das Plugin nimmt automatisch mit. Eine Audiodatei reinziehen geht auch.</p></article>
+      <article class="mode panel reveal"><div class="mode-top"><span class="tag">02</span><h3>Malen</h3></div><p>Effekt wählen, Wort anklicken. Du hörst es sofort im Song, alles läuft live mit. Gefällt nicht? Rechtsklick, weg.</p></article>
+      <article class="mode panel reveal"><div class="mode-top"><span class="tag">03</span><h3>Rüberziehen</h3></div><p>Drag to DAW: nur die Effekte als WAV, ohne trockene Vocal. Sitzt exakt auf dem Takt. Oder du lässt das Plugin einfach drauf.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Features</div>
+      <h2>Klein im Rack. Groß im Song.</h2>
+    </div>
+    <div class="bento">
+      <div class="card panel big reveal"><div class="big-num silver">48</div><h3>Acht Effekte mal sechs Module.</h3><p>Phone, Tremolo, Autopan, Chorus, Filter und Space: Jeder Effekt hat seine eigene kleine Kette. Ein Demon mit Tremolo? Ein Throw, der durchs Telefon wegläuft? Zwei Klicks.</p></div>
+      <div class="card panel reveal"><h3>Lautstärke-Kurve</h3><p>Bei Stutter, Riser und Reverse ziehst du selbst, wie es ins Wort reinwächst.</p></div>
+      <div class="card panel reveal"><h3>Kein Pitch-Unfall</h3><p>Riser und Reverse bleiben in deiner Tonart. Pitch gibt’s nur, wenn du ihn aufdrehst.</p></div>
+      <div class="card panel reveal"><h3>Im Takt</h3><p>Tempo kommt aus der DAW. Echos, Stutter und Riser sitzen im Raster.</p></div>
+      <div class="card panel reveal"><h3>Alles gespeichert</h3><p>Aufnahme, Bereiche und Regler liegen im Projekt. Morgen aufmachen, weitermachen.</p></div>
+      <div class="card panel full reveal"><h3>Läuft in deiner DAW</h3><p>VST3 für FL Studio, Ableton Live, Cubase, Studio One, Reaper, Bitwig und Co. Dazu eine Standalone-App, falls du nur schnell eine Vocal verzieren willst.</p><div class="pills"><span>VST3</span><span>STANDALONE</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BETA -->
+<section class="sec" id="download"><span id="beta"></span>
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Beta · Version <span class="ver">1.3.2</span></div>
+      <h2>Anfragen. Installieren. Tropfen lassen.</h2>
+      <p>UBDrip läuft gerade als Beta auf Anfrage und ist solange gratis. Du bekommst das Setup per E-Mail. Danach DAW neu starten, UBDrip liegt unter <b>UNIQUEBABY</b>.</p>
+    </div>
+    <div class="dl">
+      <div class="dl-card panel reveal">
+        <div class="os"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zm8-1.15L21 3v8.5H11zM3 12.5h7v7l-7-1zm8 0h10V21l-10-1.4z" fill="currentColor"/></svg><div><h3>Windows</h3><span class="mono dim">10 / 11 · 64-Bit</span></div></div>
+        <ul><li>VST3-Plugin für jede gängige DAW</li><li>Standalone-App + Startmenü</li><li>Updates installieren sich einfach drüber</li></ul>
+        <a class="btn primary wide ubx-beta" href="#beta-anfragen" data-app="UBDrip" data-os="Windows">Beta anfragen · Windows</a>
+        <p class="fine">SmartScreen-Hinweis? „Weitere Informationen“ › „Trotzdem ausführen“.</p>
+      </div>
+      <div class="dl-card panel reveal">
+        <div class="os"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7a4.6 4.6 0 0 0-3.6-2c-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.9a4.8 4.8 0 0 0-4 2.5c-1.8 3-.5 7.5 1.2 9.9.8 1.2 1.8 2.5 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8 2.2-1.2 3-2.4a10 10 0 0 0 1.4-2.8 4.3 4.3 0 0 1-2.7-4ZM14 5.2a4.4 4.4 0 0 0 1-3.2 4.5 4.5 0 0 0-3 1.5 4.2 4.2 0 0 0-1 3.1A3.7 3.7 0 0 0 14 5.2Z" fill="currentColor"/></svg><div><h3>macOS</h3><span class="mono dim">In Arbeit</span></div></div>
+        <ul><li>Geplant: VST3, Audio Unit und App</li><li>Apple Silicon &amp; Intel</li><li>Trag dich ein, dann melden wir uns zum Start</li></ul>
+        <a class="btn primary wide ubx-beta" href="#beta-anfragen" data-app="UBDrip" data-os="Mac">Für Mac vormerken</a>
+        <p class="fine">Die Mac-Version ist noch nicht fertig. Die Demo oben läuft aber auch auf dem Mac.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec credits" id="credits">
+  <div class="wrap narrow">
+    <div class="panel reveal cr">
+      <img src="assets/icon-256.png" alt="UBDrip Icon" width="112" height="112">
+      <div class="eyebrow">Entwickelt von</div>
+      <h2>gelounique</h2>
+      <p class="names">Gelo Santino Mares · UNIQUEBABY LAB</p>
+      <div class="cta"><a class="btn ghost" href="https://uniquebaby.de" target="_blank" rel="noopener">uniquebaby.de</a><a class="btn ghost" href="https://instagram.com/gelounique" target="_blank" rel="noopener">@gelounique</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<section class="ubx-next" aria-label="Nächstes Kapitel"><a href="https://ubtune.uniquebaby.de/"><span class="ubx-next-k">Nächstes Kapitel</span><span class="ubx-next-t">UBTune <i aria-hidden="true">→</i></span></a></section>
+<footer class="ft"><div class="wrap"><div class="ft-l"><a href="https://uniquebaby.de/" aria-label="UNIQUEBABY"><img src="ubx/uniquebaby.png" alt="UNIQUEBABY"></a><span>© 2026</span></div><nav aria-label="Legal"><a href="https://uniquebaby.de/">Startseite</a><a href="https://uniquebaby.de/lab">UB Lab</a><a href="https://uniquebaby.de/kontakt">Kontakt</a><a href="https://uniquebaby.de/impressum">Impressum</a><a href="https://uniquebaby.de/datenschutz">Datenschutz</a></nav></div></footer>
+
+<script src="js/engine.js?v=1" defer></script>
+<script src="js/site.js?v=1" defer></script>
+<script src="js/demo.js?v=1" defer></script>
+<script src="/ub-i18n-en.js?v=1" defer></script><script src="/ub-i18n.js?v=2611251" defer></script><script src="ubx/ubx-fx.js?v=202612221" defer></script><script src="ubx/ubx-dim.js?v=202612221" defer></script><script src="ubx/ubx-drip.js?v=202612221" defer></script><script src="ubx/ubx-beta.js?v=202612221" defer></script>
+<script defer src="https://uniquebaby.de/api/t.js"></script>
+</body>
+</html>
