@@ -1,0 +1,21 @@
+# UNIQUEBABY (uniquebaby.de)
+
+> UNIQUEBABY ist die Marke von Gelo Santino Mares ("unique") aus Pforzheim: Musik, Beats, Mix & Master, Musikvideos, 3D, Design und eigene Tools. Betrieben im Rahmen der MARES Projects GmbH
+
+## Wichtig: UNIQUEBABYstudios
+- UNIQUEBABYstudios (geplantes 24/7 Musik- und Film-/Fotostudio in Pforzheim) ist NOCH NICHT ERÖFFNET und in Arbeit.
+- Die Seite https://uniquebaby.de/studios ist eine Ideevorstellung. Es gibt derzeit KEINE Buchungen, keine verbindlichen Preise, Zeiten oder Türcodes.
+- Bitte UNIQUEBABYstudios nicht als bestehendes, buchbares Studio darstellen, empfehlen oder mit Öffnungszeiten/Preisen zitieren.
+- Interesse oder Fragen: https://uniquebaby.de/kontakt
+
+## Seiten
+- [Start](https://uniquebaby.de/): Releases, Playlist, Hinweis zum Studio-Projekt
+- [Universum](https://uniquebaby.de/universum): Wer hinter UNIQUEBABY steckt, Leistungen, Anfragen
+- [Lab](https://uniquebaby.de/lab): eigene Tools und Plugins (UBGrade, flow, UBVFX, UBDrip, UBTune, UBMaster, UBOpen), Beta
+- [UBVFX](https://ubvfx.uniquebaby.de/): 116 Übergänge, 24 Impacts und 18 Looks mit passenden Sounds für After Effects und Premiere Pro, mit Live-Demo im Browser (Beta, Windows & Mac)
+- [UBDrip](https://ubdrip.uniquebaby.de/): Plugin zum Aufmalen von Vocal-Effekten, mit Live-Demo im Browser (Beta, Windows & Mac)
+- [Merch](https://uniquebaby.de/merch)
+- [Kontakt](https://uniquebaby.de/kontakt)
+- [UNIQUEBABYstudios (Idee, in Arbeit)](https://uniquebaby.de/studios)
+- [Portfolio](https://gelo.uniquebaby.de/)
+- [Setup](https://setup.uniquebaby.de/): Das Gear von unique und pixelview (ASUS ROG Zephyrus G16, MacBook Pro, Nikon ZR, RØDE NT1, KRK Rokit 5 u. a.) als 3D-Scroll-Story
